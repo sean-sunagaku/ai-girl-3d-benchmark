@@ -1,6 +1,6 @@
 # AI Girl 3D Benchmark
 
-参照写真1枚から、2026-10-14の4モデルと、後日追加したKimi K3.1 Pro・GPT-6.1 Terra・Claude Fable 5.2・Gemini 4 Carbon・GPT-6.2 Astra・GPT-6.2 Solが実際のBlenderで制作した人物の上半身モデルを公開します。元の写真、渡した指示、生成コード、レンダー画像、編集可能なBlenderシーンを、誰でも見て使える形で収録しています。
+参照写真1枚から、2026-10-14の4モデルと、後日追加したKimi K3.1 Pro・GPT-6.1 Terra・Claude Fable 5.2・Gemini 4 Carbon・GPT-6.2 Astra・GPT-6.2 Sol・Gemini 4 Hydrogen・Gemini 4 Neon・GPT-6.3 Astraが実際のBlenderで制作した人物の上半身モデルを公開します。元の写真、渡した指示、生成コード、レンダー画像、編集可能なBlenderシーンを、誰でも見て使える形で収録しています。
 
 **外見の採点・順位付けは行いません。元写真と成果物を見比べてください。**
 
@@ -10,6 +10,13 @@
 - [同じ入力で制作する・既存のモデルを開く](docs/REPRODUCE.md)
 - [実験条件と収録範囲](docs/PROTOCOL.md)
 - [AI向けの制作・閲覧手順スキル](skills/blender-character-benchmark/SKILL.md)
+
+## GPT-6.3 Astra の追加実行（2026-12-12）
+
+[ポートレートと4方向の画像](runs/2026-12-12/README.md) · [Blenderシーン](runs/2026-12-12/procedural/gpt-6.3-astra/character.blend) · [人物のみのGLB](runs/2026-12-12/procedural/gpt-6.3-astra/character.glb) · [ビューアーの開き方](viewer/README.md)
+
+対話版 Codex CLI の独立スレッドで、共通の写真と課題文を使って初回版（写真テクスチャ禁止）を制作しました。
+[実行記録](runs/2026-12-12/harness/README.md)に Fast の設定とトークン実績を、[技術検査](runs/2026-12-12/procedural/gpt-6.3-astra/validation.json)に別セッションでの再ビルドと検証結果を収録しています。写真テクスチャ許可版は未実施です。
 
 ## Gemini 4 Neon の追加実行（2026-11-19）
 
@@ -68,7 +75,7 @@
 [編集可能なBlenderシーン](runs/2026-10-25/procedural/kimi-k3.1-pro/character.blend)、
 [閲覧用GLB](runs/2026-10-25/procedural/kimi-k3.1-pro/character.glb) を取得できます。
 
-[HTMLビューアー](viewer/index.html)ではAstra・Sol・Carbon・Fable 5.2・Terra・Kimiを切り替え、元写真、回転・拡大できるGLB、各5方向のPNGを表示します。
+[HTMLビューアー](viewer/index.html)では追加モデルを切り替え、元写真、回転・拡大できるGLB、各5方向のPNGを表示します。
 リポジトリのルートで `python3 -m http.server 8765 --bind localhost` を実行し、
 `http://localhost:8765/viewer/` を開いてください。手順は [viewer/README.md](viewer/README.md) にあります。
 
@@ -105,7 +112,7 @@ OpenCodeでの継続指示、コード回収、Blender API互換修正、コー�
 
 ## 入手できるもの
 
-通常のGitには、元写真、共通ベースメッシュ、入力情報、プロンプト、2026-10-14の8件のコードと付属素材、元のPNGに加え、Kimi・Terra・Fable 5.2のシーン・GLB・検査記録も収録しています。
+通常のGitには、元写真、共通ベースメッシュ、入力情報、プロンプト、2026-10-14の8件のコードと付属素材、元のPNGに加え、GPT-6.3 Astraなど追加モデルのシーン・GLB・検査記録も収録しています。
 
 `.blend` と既存のWeb用 `.glb` は、**このリポジトリのRelease**に置いています。`blender-scenes.zip` をリポジトリのルートに展開すると、8件の `character.blend` と追加版の `source-character.blend` が、それぞれのコードと同じディレクトリに揃います。新しくGit LFSを設定する必要はありません。
 

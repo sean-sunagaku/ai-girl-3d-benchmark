@@ -201,6 +201,16 @@
       "run_record": "runs/2026-11-19/run.json",
       "technical_validation": "runs/2026-11-19/procedural/gemini-4-neon/validation.json",
       "existing_web_glb": true
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "date_jst": "2026-12-12",
+      "stage": "procedural",
+      "requested_model": "gpt-6.3-astra",
+      "path": "runs/2026-12-12/procedural/gpt-6.3-astra",
+      "run_record": "runs/2026-12-12/run.json",
+      "technical_validation": "runs/2026-12-12/procedural/gpt-6.3-astra/validation.json",
+      "existing_web_glb": true
     }
   ]
 }

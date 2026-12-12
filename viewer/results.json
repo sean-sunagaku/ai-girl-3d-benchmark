@@ -1,6 +1,32 @@
 {
-  "default_model": "gpt-6.2-astra",
+  "default_model": "gpt-6.3-astra",
   "models": {
+    "gpt-6.3-astra": {
+      "model": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "run_date": "2026.12.12",
+      "harness": "Codex CLI 0.177.3（対話版・Fast）",
+      "stages": {
+        "procedural": {
+          "glb": "../runs/2026-12-12/procedural/gpt-6.3-astra/character.glb",
+          "blend": "../runs/2026-12-12/procedural/gpt-6.3-astra/character.blend",
+          "code": "../runs/2026-12-12/procedural/gpt-6.3-astra/build.py",
+          "readme": "../runs/2026-12-12/procedural/gpt-6.3-astra/README.md",
+          "validation": "../runs/2026-12-12/procedural/gpt-6.3-astra/validation.json",
+          "renders": {
+            "beauty": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/beauty.png",
+            "front": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/front.png",
+            "three-quarter": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/three-quarter.png",
+            "side": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/side.png",
+            "back": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/back.png"
+          },
+          "camera_orbit": "0deg 80deg 95%"
+        }
+      },
+      "run_record": "../runs/2026-12-12/run.json",
+      "pending_note": "写真テクスチャ許可版は今回の対象外です。",
+      "cost_note": "Codex のサブスクリプション枠で制作。入力 2,613,176（うちキャッシュ 2,558,848）、出力 17,304 トークン。従量課金 API の利用はありません。"
+    },
     "gpt-6.2-astra": {
       "model": "GPT-6.2 Astra",
       "model_id": "gpt-6.2-astra",

@@ -25,6 +25,8 @@ __pycache__/
 !runs/2026-11-18/procedural/gemini-4-hydrogen/character.glb
 !runs/2026-11-19/procedural/gemini-4-neon/character.blend
 !runs/2026-11-19/procedural/gemini-4-neon/character.glb
+!runs/2026-12-12/procedural/gpt-6.3-astra/character.blend
+!runs/2026-12-12/procedural/gpt-6.3-astra/character.glb
 .env
 .env.*
 .work/

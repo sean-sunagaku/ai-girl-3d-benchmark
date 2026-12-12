@@ -1,0 +1,226 @@
+{
+  "desktop": {
+    "active": "gpt-6.3-astra",
+    "client_width": 1425,
+    "document_width": 1425,
+    "glb": "runs/2026-12-12/procedural/gpt-6.3-astra/character.glb",
+    "loaded": true,
+    "loading_hidden": true,
+    "model": "GPT-6.3 Astra",
+    "model_id": "gpt-6.3-astra",
+    "model_visible": true,
+    "page_title": "GPT-6.3 Astra — AI Girl 3D Benchmark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "screenshot_scroll_y": 110
+  },
+  "portrait": {
+    "label": "ポートレート",
+    "loading_hidden": true,
+    "selected": "beauty",
+    "size": [
+      960,
+      1040
+    ],
+    "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/beauty.png",
+    "visible": true
+  },
+  "checked_at": "2026-12-12",
+  "method": "Local repository on port 8765, isolated Chromium session via agent-browser 0.25.4",
+  "model": "gpt-6.3-astra",
+  "static_path_check": {
+    "references": 109,
+    "unique_paths": 106,
+    "all_referenced_paths_exist": true
+  },
+  "renders": {
+    "beauty": {
+      "label": "ポートレート",
+      "loading_hidden": true,
+      "selected": "beauty",
+      "size": [
+        960,
+        1040
+      ],
+      "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/beauty.png",
+      "visible": true
+    },
+    "front": {
+      "label": "正面",
+      "loading_hidden": true,
+      "selected": "front",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/front.png",
+      "visible": true
+    },
+    "three-quarter": {
+      "label": "斜め",
+      "loading_hidden": true,
+      "selected": "three-quarter",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/three-quarter.png",
+      "visible": true
+    },
+    "side": {
+      "label": "横",
+      "loading_hidden": true,
+      "selected": "side",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/side.png",
+      "visible": true
+    },
+    "back": {
+      "label": "背面",
+      "loading_hidden": true,
+      "selected": "back",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/back.png",
+      "visible": true
+    }
+  },
+  "links": [
+    {
+      "bytes": 13505947,
+      "download": true,
+      "id": "download-blend",
+      "path": "runs/2026-12-12/procedural/gpt-6.3-astra/character.blend",
+      "sha256": "49eac1a0305429a68d2b01e0a7fd33caa6ef03474e8bd74adbde7ce9fe20493b",
+      "status": 200,
+      "actual_download_byte_identical": true
+    },
+    {
+      "bytes": 13128256,
+      "download": true,
+      "id": "download-glb",
+      "path": "runs/2026-12-12/procedural/gpt-6.3-astra/character.glb",
+      "sha256": "be280958e9c58695b1d678db8d14897b8ebd01b5ea216dd910e07384bb12e2ad",
+      "status": 200,
+      "actual_download_byte_identical": true
+    },
+    {
+      "bytes": 5358,
+      "download": false,
+      "id": "run-record",
+      "path": "runs/2026-12-12/run.json",
+      "sha256": "56279e263ea6a92a7feb5a7f9d85f424e170869befcd4a6ac725fd27c729d105",
+      "status": 200
+    },
+    {
+      "bytes": 20175,
+      "download": false,
+      "id": "source-code",
+      "path": "runs/2026-12-12/procedural/gpt-6.3-astra/build.py",
+      "sha256": "b74517aed54976f69a5423e6992f4f8156b679e9439ed173556320f910b83954",
+      "status": 200
+    },
+    {
+      "bytes": 3368,
+      "download": false,
+      "id": "run-readme",
+      "path": "runs/2026-12-12/procedural/gpt-6.3-astra/README.md",
+      "sha256": "af8378566610820e2717b629cc22af58842f3d508c8de63706223537dc440d1c",
+      "status": 200
+    },
+    {
+      "bytes": 215590,
+      "download": false,
+      "id": "scene-report",
+      "path": "runs/2026-12-12/procedural/gpt-6.3-astra/validation.json",
+      "sha256": "a28f9abc8e274c756ed011726b442abd38c7b00a8c965873f21b5c292f0f9c36",
+      "status": 200
+    }
+  ],
+  "camera": {
+    "orbit_by_drag": true,
+    "zoom_by_wheel": true,
+    "zoom_method": "WheelEvent dispatched to the model interaction surface via agent-browser eval",
+    "reset": true,
+    "initial": {
+      "fov": 30.000000000000004,
+      "phi": 1.3962634015954636,
+      "radius": 1.4816508802755817,
+      "theta": 0
+    },
+    "dragged": {
+      "fov": 30.000000000000004,
+      "phi": 1.053544203022031,
+      "radius": 1.4816508802755817,
+      "theta": -1.5079644737231004
+    },
+    "zoomed": {
+      "fov": 22.67351224367177,
+      "phi": 1.053544203022031,
+      "radius": 1.1102999684555994,
+      "theta": -1.5079644737231004
+    },
+    "restored": {
+      "fov": 30.000000000000004,
+      "phi": 1.3962634015954636,
+      "radius": 1.4816508802755817,
+      "theta": 0
+    }
+  },
+  "stages": {
+    "astra": {
+      "reason": "写真テクスチャ許可版は今回の対象外です。",
+      "selected": "procedural",
+      "stage_two_disabled": true
+    },
+    "reselected_model_and_stage_without_spinner": true,
+    "two_stage_control": "claude-fable-5.2",
+    "procedural_to_photo_and_back": true,
+    "selected_astra_again": true
+  },
+  "failure": {
+    "simulation": "Temporary invalid model src in this browser tab",
+    "load_error_visible": true,
+    "portrait_after_error": true,
+    "default_model_after_reload": "gpt-6.3-astra"
+  },
+  "mobile": {
+    "active": "gpt-6.3-astra",
+    "client_width": 375,
+    "document_width": 375,
+    "glb": "runs/2026-12-12/procedural/gpt-6.3-astra/character.glb",
+    "loaded": true,
+    "loading_hidden": true,
+    "model": "GPT-6.3 Astra",
+    "model_id": "gpt-6.3-astra",
+    "model_visible": true,
+    "page_title": "GPT-6.3 Astra — AI Girl 3D Benchmark",
+    "viewport": [
+      390,
+      844
+    ],
+    "portrait": {
+      "label": "ポートレート",
+      "loading_hidden": true,
+      "selected": "beauty",
+      "size": [
+        960,
+        1040
+      ],
+      "url": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/beauty.png",
+      "visible": true
+    },
+    "layout": {
+      "max_right": 355,
+      "stacked": true,
+      "width": 375
+    }
+  }
+}
