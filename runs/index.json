@@ -211,6 +211,16 @@
       "run_record": "runs/2026-12-12/run.json",
       "technical_validation": "runs/2026-12-12/procedural/gpt-6.3-astra/validation.json",
       "existing_web_glb": true
+    },
+    {
+      "id": "gemini-helium",
+      "date_jst": "2026-12-19",
+      "stage": "procedural",
+      "requested_model": "gemini-helium-medium",
+      "path": "runs/2026-12-19/procedural/gemini-helium",
+      "run_record": "runs/2026-12-19/run.json",
+      "technical_validation": "runs/2026-12-19/procedural/gemini-helium/validation.json",
+      "existing_web_glb": true
     }
   ]
 }

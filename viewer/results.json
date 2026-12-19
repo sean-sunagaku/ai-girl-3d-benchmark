@@ -1,6 +1,32 @@
 {
-  "default_model": "gpt-6.3-astra",
+  "default_model": "gemini-helium",
   "models": {
+    "gemini-helium": {
+      "model": "Gemini Helium",
+      "model_id": "gemini-helium-medium",
+      "run_date": "2026.12.19",
+      "harness": "agy 1.6.1 · Google AI Ultra（Medium）",
+      "stages": {
+        "procedural": {
+          "glb": "../runs/2026-12-19/procedural/gemini-helium/character.glb",
+          "blend": "../runs/2026-12-19/procedural/gemini-helium/character.blend",
+          "code": "../runs/2026-12-19/procedural/gemini-helium/build.py",
+          "readme": "../runs/2026-12-19/procedural/gemini-helium/README.md",
+          "validation": "../runs/2026-12-19/procedural/gemini-helium/validation.json",
+          "renders": {
+            "beauty": "../runs/2026-12-19/procedural/gemini-helium/renders/beauty.png",
+            "front": "../runs/2026-12-19/procedural/gemini-helium/renders/front.png",
+            "three-quarter": "../runs/2026-12-19/procedural/gemini-helium/renders/three-quarter.png",
+            "side": "../runs/2026-12-19/procedural/gemini-helium/renders/side.png",
+            "back": "../runs/2026-12-19/procedural/gemini-helium/renders/back.png"
+          },
+          "camera_orbit": "0deg 80deg 95%"
+        }
+      },
+      "run_record": "../runs/2026-12-19/run.json",
+      "pending_note": "写真テクスチャ許可版は今回の対象外です。",
+      "cost_note": "Google AI Ultra のサブスクリプション枠で制作。agy の最終記録では入力 186,059、出力 73,327、合計 259,386 トークン。キャッシュ読み取り 3,576,196 トークンは別計上です。従量課金 API は利用していません。"
+    },
     "gpt-6.3-astra": {
       "model": "GPT-6.3 Astra",
       "model_id": "gpt-6.3-astra",

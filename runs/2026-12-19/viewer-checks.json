@@ -1,0 +1,230 @@
+{
+  "desktop": {
+    "active": "gemini-helium",
+    "client_width": 1425,
+    "document_width": 1425,
+    "glb": "runs/2026-12-19/procedural/gemini-helium/character.glb",
+    "loaded": true,
+    "loading_hidden": true,
+    "model": "Gemini Helium",
+    "model_id": "gemini-helium-medium",
+    "model_visible": true,
+    "page_title": "Gemini Helium — AI Girl 3D Benchmark",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "screenshot_scroll_y": 129,
+    "harness": "agy 1.6.1 · Google AI Ultra（Medium）"
+  },
+  "portrait": {
+    "label": "ポートレート",
+    "loading_hidden": true,
+    "selected": "beauty",
+    "size": [
+      960,
+      1040
+    ],
+    "url": "../runs/2026-12-19/procedural/gemini-helium/renders/beauty.png",
+    "visible": true
+  },
+  "checked_at": "2026-12-19",
+  "method": "Loopback server on a dedicated ephemeral port, isolated Chromium via agent-browser 0.25.4",
+  "model": "gemini-helium",
+  "static_path_check": {
+    "references": 120,
+    "unique_paths": 117,
+    "all_referenced_paths_exist": true
+  },
+  "renders": {
+    "beauty": {
+      "label": "ポートレート",
+      "loading_hidden": true,
+      "selected": "beauty",
+      "size": [
+        960,
+        1040
+      ],
+      "url": "../runs/2026-12-19/procedural/gemini-helium/renders/beauty.png",
+      "visible": true
+    },
+    "front": {
+      "label": "正面",
+      "loading_hidden": true,
+      "selected": "front",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-19/procedural/gemini-helium/renders/front.png",
+      "visible": true
+    },
+    "three-quarter": {
+      "label": "斜め",
+      "loading_hidden": true,
+      "selected": "three-quarter",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-19/procedural/gemini-helium/renders/three-quarter.png",
+      "visible": true
+    },
+    "side": {
+      "label": "横",
+      "loading_hidden": true,
+      "selected": "side",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-19/procedural/gemini-helium/renders/side.png",
+      "visible": true
+    },
+    "back": {
+      "label": "背面",
+      "loading_hidden": true,
+      "selected": "back",
+      "size": [
+        768,
+        768
+      ],
+      "url": "../runs/2026-12-19/procedural/gemini-helium/renders/back.png",
+      "visible": true
+    }
+  },
+  "links": [
+    {
+      "bytes": 6851617,
+      "download": true,
+      "id": "download-blend",
+      "path": "runs/2026-12-19/procedural/gemini-helium/character.blend",
+      "sha256": "6e8947184a01d97ccebcb1560d7c454ee4ab9b90607940dd49f58d522019e67a",
+      "status": 200,
+      "actual_download_byte_identical": true,
+      "download_check": "Playwright in a second isolated Chromium session"
+    },
+    {
+      "bytes": 11221136,
+      "download": true,
+      "id": "download-glb",
+      "path": "runs/2026-12-19/procedural/gemini-helium/character.glb",
+      "sha256": "1237fb22c9e42f965cc165997386c27a2e49754fc34ffa0ca1e9e9522c9df736",
+      "status": 200,
+      "actual_download_byte_identical": true,
+      "download_check": "Playwright in a second isolated Chromium session"
+    },
+    {
+      "bytes": 2459,
+      "download": false,
+      "id": "run-record",
+      "path": "runs/2026-12-19/run.json",
+      "sha256": "8b70f3a03c23204d7339825c5c8225961468334b38ce71372c96e37f08490aec",
+      "status": 200
+    },
+    {
+      "bytes": 72257,
+      "download": false,
+      "id": "source-code",
+      "path": "runs/2026-12-19/procedural/gemini-helium/build.py",
+      "sha256": "51c8bda279817d373d9d6fde024692127491c43f9d2546c52857ab385ad4d5c4",
+      "status": 200
+    },
+    {
+      "bytes": 7431,
+      "download": false,
+      "id": "run-readme",
+      "path": "runs/2026-12-19/procedural/gemini-helium/README.md",
+      "sha256": "db00b1f905545ee8259be2633900a54f1f56beaa743ef6dd8c1369603e326796",
+      "status": 200
+    },
+    {
+      "bytes": 41664,
+      "download": false,
+      "id": "scene-report",
+      "path": "runs/2026-12-19/procedural/gemini-helium/validation.json",
+      "sha256": "33d01503bf5b8b05acaf968835adc9595df1c4beb6635051372a9455f57a91a3",
+      "status": 200
+    }
+  ],
+  "camera": {
+    "orbit_by_drag": true,
+    "zoom_by_wheel": true,
+    "zoom_method": "WheelEvent dispatched to the model interaction surface via agent-browser eval",
+    "reset": true,
+    "initial": {
+      "fov": 30.000000000000004,
+      "phi": 1.3962634015954636,
+      "radius": 1.539467002657358,
+      "theta": 0
+    },
+    "dragged": {
+      "fov": 30.000000000000004,
+      "phi": 1.053544203022031,
+      "radius": 1.539467002657358,
+      "theta": -1.5079644737231004
+    },
+    "zoomed": {
+      "fov": 22.67351224367177,
+      "phi": 1.053544203022031,
+      "radius": 1.1536254506668826,
+      "theta": -1.5079644737231004
+    },
+    "restored": {
+      "fov": 30.000000000000004,
+      "phi": 1.3962634015954636,
+      "radius": 1.539467002657358,
+      "theta": 0
+    }
+  },
+  "stages": {
+    "helium": {
+      "reason": "写真テクスチャ許可版は今回の対象外です。",
+      "selected": "procedural",
+      "stage_two_disabled": true
+    },
+    "reselected_model_and_stage_without_spinner": true,
+    "two_stage_control": "claude-fable-5.2",
+    "procedural_to_photo_and_back": true,
+    "selected_helium_again": true,
+    "astra_glb_loaded": true
+  },
+  "failure": {
+    "simulation": "Temporary invalid model src in this browser tab",
+    "load_error_visible": true,
+    "portrait_after_error": true,
+    "default_model_after_reload": "gemini-helium"
+  },
+  "mobile": {
+    "active": "gemini-helium",
+    "client_width": 375,
+    "document_width": 375,
+    "glb": "runs/2026-12-19/procedural/gemini-helium/character.glb",
+    "loaded": true,
+    "loading_hidden": true,
+    "model": "Gemini Helium",
+    "model_id": "gemini-helium-medium",
+    "model_visible": true,
+    "page_title": "Gemini Helium — AI Girl 3D Benchmark",
+    "viewport": [
+      390,
+      844
+    ],
+    "portrait": {
+      "label": "ポートレート",
+      "loading_hidden": true,
+      "selected": "beauty",
+      "size": [
+        960,
+        1040
+      ],
+      "url": "../runs/2026-12-19/procedural/gemini-helium/renders/beauty.png",
+      "visible": true
+    },
+    "layout": {
+      "max_right": 355,
+      "stacked": true,
+      "width": 375
+    }
+  }
+}

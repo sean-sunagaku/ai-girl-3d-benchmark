@@ -4,6 +4,7 @@
 
 元の写真と各モデルの出力を、そのまま掲載しています。画像をクリックすると原寸で開けます。外見の採点・順位付けは行いません。
 
+2026-12-19の追加実行：[Gemini Heliumの結果](runs/2026-12-19/README.md)（初回のみ）。
 2026-12-12の追加実行：[GPT-6.3 Astraの結果](runs/2026-12-12/README.md)（初回のみ）。
 2026-11-19の追加実行：[Gemini 4 Neonの結果](runs/2026-11-19/README.md)（初回のみ）。
 2026-11-18の追加実行：[GPT-6.2 Astra / GPT-6.2 Solの結果](runs/2026-11-18/README.md)（初回のみ）。
@@ -12,6 +13,10 @@
 2026-10-27の追加実行：[GPT-6.1 Terraの結果](runs/2026-10-27/README.md)。
 2026-10-25の追加実行：[Kimi K3.1 Proの結果](runs/2026-10-25/README.md)。
 [HTMLビューアー](viewer/index.html)では追加モデルを切り替えて、3Dと5方向の画像を確認できます。
+
+| Gemini Helium · 初回 |
+| --- |
+| [![Gemini Heliumの初回の完成カット](runs/2026-12-19/procedural/gemini-helium/renders/beauty.png)](runs/2026-12-19/README.md) |
 
 | GPT-6.3 Astra · 初回 |
 | --- |

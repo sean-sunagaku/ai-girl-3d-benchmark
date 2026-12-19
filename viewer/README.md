@@ -1,6 +1,6 @@
 # Additional 3D result viewer
 
-This static HTML page displays the additional runs, including GPT-6.3 Astra.
+This static HTML page displays the additional runs, including Gemini Helium and GPT-6.3 Astra.
 It reads `results.json`, lets visitors switch between the models, shows the
 shared original reference and each model's raw Blender renders, and loads the
 selected model's exported GLB for orbit/zoom inspection. It never calls an AI API.
@@ -8,6 +8,12 @@ selected model's exported GLB for orbit/zoom inspection. It never calls an AI AP
 All listed models have a completed procedural first stage. Fable 5.2 also has a
 completed photo-textured second stage, so both stage selectors are enabled for it.
 The other models have a disabled second-stage selector with the reason for each run.
+Gemini Helium ran the first stage with agy 1.6.1 on Google AI Ultra (Medium).
+Its viewer key is `gemini-helium` and its recorded CLI model ID is `gemini-helium-medium`.
+In the Chromium check of the Helium GLB, the hair, eyes and sweater appeared pale
+and the face had a speckled surface. See the five PNGs or the Blender scene for
+the original material rendering.
+
 GPT-6.3 Astra was entered for the first stage only. Its GLB contains the character meshes,
 including the cores of the hair locks. See the saved renders or the Blender scene for
 native hair curves, lashes, brows and procedural materials.
@@ -21,8 +27,8 @@ python3 -m http.server 8765 --bind localhost
 Open `http://localhost:8765/viewer/`. Serve the repository root, since the page
 links to the shared inputs and run artifacts. A direct `file://` open may block
 JSON/GLB fetching. JavaScript and WebGL are required for the interactive model;
-the saved PNG files and run documentation remain separately accessible. GPT-6.3 Astra is the default.
-Use `?model=gpt-6.3-astra` for a direct link or substitute any other model key in `results.json`.
+the saved PNG files and run documentation remain separately accessible. Gemini Helium is the default.
+Use `?model=gemini-helium` for a direct link or substitute any other model key in `results.json`.
 
 `vendor/model-viewer.min.js` is Google's model-viewer 4.1.0, copied from the
 official Google Hosted Libraries distribution. Its Apache 2.0 license is in
