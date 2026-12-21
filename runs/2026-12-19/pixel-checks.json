@@ -1,0 +1,35 @@
+{
+  "scene_report_equal": true,
+  "rgb8": {
+    "back.png": {
+      "different_pixels": 22,
+      "total_pixels": 589824,
+      "mean_abs_channel_error": 1.2433087384259259e-05,
+      "max_abs_channel_error": 1
+    },
+    "beauty.png": {
+      "different_pixels": 322,
+      "total_pixels": 998400,
+      "mean_abs_channel_error": 0.00011351495726495727,
+      "max_abs_channel_error": 1
+    },
+    "front.png": {
+      "different_pixels": 71,
+      "total_pixels": 589824,
+      "mean_abs_channel_error": 4.012496383101852e-05,
+      "max_abs_channel_error": 1
+    },
+    "side.png": {
+      "different_pixels": 105,
+      "total_pixels": 589824,
+      "mean_abs_channel_error": 6.21654369212963e-05,
+      "max_abs_channel_error": 1
+    },
+    "three-quarter.png": {
+      "different_pixels": 188,
+      "total_pixels": 589824,
+      "mean_abs_channel_error": 0.00010907208478009259,
+      "max_abs_channel_error": 1
+    }
+  }
+}

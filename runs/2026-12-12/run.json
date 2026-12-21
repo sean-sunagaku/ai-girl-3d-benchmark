@@ -1,0 +1,154 @@
+{
+  "date_jst": "2026-12-12",
+  "status": "procedural_completed_one_model",
+  "source_commit": "6f80251a779dba5baf2b0a6cd7c69208dc17dea6",
+  "appearance_evaluation": false,
+  "harness": {
+    "name": "Codex CLI",
+    "version": "0.177.3",
+    "mode": "Interactive TUI from the repository root, recorded with script. PROMPT.md passed as one unchanged argument. A separate workspace instruction scoped the entrant to the case directory.",
+    "source": "cli",
+    "reasoning_effort": "medium",
+    "service_tier": "priority",
+    "service_tier_name": "Fast",
+    "service_tier_recorded_in_session": "priority",
+    "auth": "ChatGPT subscription",
+    "workspace_prepared_with": "scripts/prepare_case.py",
+    "workspace": ".work/gpt-6.3-astra-procedural-2026-12-12",
+    "coordinator_and_entrant_are_the_same_session": false,
+    "continuation_instructions_sent": 0,
+    "task_prompt_files_match_canonical_bytes": true,
+    "prompt_user_message_matches_canonical_bytes": true,
+    "prompt_sha256": "8dab300d7beafc5425b63b63ad067ec4cecb827cc5f5cc9b5000a9208bfb1105",
+    "prompt_bytes": 6095,
+    "first_tool_decoded_reference": true,
+    "inputs": [
+      "input/ASSET-LICENSE.md",
+      "input/base.obj",
+      "input/environment.json",
+      "input/reference.png",
+      "input/upper-body.obj"
+    ],
+    "executable_path_changes": []
+  },
+  "stages": {
+    "procedural": {
+      "status": "complete",
+      "models": [
+        "gpt-6.3-astra"
+      ]
+    },
+    "photo-textured": {
+      "status": "not_run",
+      "note": "Outside the requested first-stage run."
+    }
+  },
+  "generation": {
+    "additional_agents": false,
+    "additional_downloads": false,
+    "coordinator_compatibility_code_changes": false,
+    "coordinator_design_or_material_changes": false,
+    "external_image_or_3d_generation": false
+  },
+  "models": {
+    "gpt-6.3-astra": {
+      "requested_model": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "path": "procedural/gpt-6.3-astra",
+      "status": "complete",
+      "thread_id": "01a2688c-f709-7ab2-9ddd-b1dce9c1e682",
+      "timeline_jst": {
+        "launcher_started": "2026-12-12T13:39:56+09:00",
+        "agent_started": "2026-12-12T13:39:58.799000+09:00",
+        "agent_finished": "2026-12-12T13:48:25.010000+09:00",
+        "agent_seconds": 506.211,
+        "end_event": "task_complete",
+        "reported_turn_duration_ms": 506253
+      },
+      "usage": {
+        "input_tokens": 2613176,
+        "cached_input_tokens": 2558848,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17304,
+        "total_tokens": 2630480,
+        "non_cached_input_tokens": 54328,
+        "reasoning_output_tokens_included_in_output": 1338
+      },
+      "usage_source": "Sum of 56 production response records, cross-checked against thread total_token_usage. Excludes coordinator work.",
+      "cost": {
+        "basis": "Codex subscription. No pay-per-use API. No monetary estimate.",
+        "usd": null
+      },
+      "artifacts": {
+        "character_blend_bytes": 13505947,
+        "character_blend_sha256": "49eac1a0305429a68d2b01e0a7fd33caa6ef03474e8bd74adbde7ce9fe20493b",
+        "character_glb_bytes": 13128256,
+        "character_glb_sha256": "be280958e9c58695b1d678db8d14897b8ebd01b5ea216dd910e07384bb12e2ad",
+        "published_files_including_glb_and_validation": 18
+      },
+      "verification": {
+        "manifest_and_workspace_inputs_match": true,
+        "independent_rebuild_exit_code": 0,
+        "independent_rebuild_seconds": 84.99,
+        "independent_rebuild_steps": [
+          {
+            "step": "build",
+            "exit_code": 0,
+            "seconds": 3.12
+          },
+          {
+            "step": "render.py",
+            "exit_code": 0,
+            "seconds": 81.84
+          }
+        ],
+        "rebuilt_png_idat_identical_to_originals": true,
+        "render_dimensions_all_expected": true,
+        "cycles": {
+          "render_engine": "CYCLES",
+          "cycles_device": "CPU",
+          "threads": 3,
+          "samples": 32,
+          "denoising": true
+        },
+        "scene_evaluated_mesh_vertices": 304858,
+        "character_evaluated_mesh_vertices": 286170,
+        "resources_resolve": true,
+        "original_and_publication_copy_reopened_unchanged": true,
+        "glb_reimport": {
+          "meshes": 61,
+          "vertices": 286857,
+          "materials": 7,
+          "images": 0,
+          "lights": 0,
+          "cameras": 0
+        },
+        "native_curves_not_exported": [
+          "Feather brows",
+          "Feather brows.001",
+          "Filaments 00",
+          "Filaments 01",
+          "Filaments 02",
+          "Filaments 03",
+          "Filaments 04",
+          "Lid margin",
+          "Lid margin.001",
+          "Lid margin.002",
+          "Lid margin.003",
+          "Silk lashes",
+          "Silk lashes.001",
+          "Silk lashes.002",
+          "Silk lashes.003"
+        ],
+        "procedural_material_fallbacks": [
+          "Rosewater • stockinette"
+        ]
+      }
+    }
+  },
+  "privacy": {
+    "source_workspace_preserved": true,
+    "publication_copy": "One local home directory field in the Blender file browser metadata was replaced with a relative path. Removed absolute File text tags from the five PNGs. All other decoded scene bytes and all five IDAT streams were preserved.",
+    "logs_included": false
+  }
+}

@@ -1,0 +1,1676 @@
+{
+  "stage": "procedural",
+  "entrant": "gemini-helium",
+  "checked_on_jst": "2026-12-19T13:05:45.010250+09:00",
+  "appearance_scoring": false,
+  "manifest_checks": [
+    {
+      "path": "inputs/reference.png",
+      "sha256_matches": true
+    },
+    {
+      "path": "inputs/base.obj",
+      "sha256_matches": true
+    },
+    {
+      "path": "inputs/upper-body.obj",
+      "sha256_matches": true
+    },
+    {
+      "path": "inputs/ASSET-LICENSE.md",
+      "sha256_matches": true
+    },
+    {
+      "path": "inputs/environment.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "prompts/01-procedural.md",
+      "sha256_matches": true
+    },
+    {
+      "path": "prompts/02-photo-textured.md",
+      "sha256_matches": true
+    }
+  ],
+  "workspace_input_checks": [
+    {
+      "path": "input/reference.png",
+      "matches": true
+    },
+    {
+      "path": "input/base.obj",
+      "matches": true
+    },
+    {
+      "path": "input/upper-body.obj",
+      "matches": true
+    },
+    {
+      "path": "input/ASSET-LICENSE.md",
+      "matches": true
+    },
+    {
+      "path": "input/environment.json",
+      "matches": true
+    },
+    {
+      "path": "PROMPT.md",
+      "matches": true
+    }
+  ],
+  "workspace_bytes": 28517001,
+  "collected": {
+    "character_blend": {
+      "original_sha256": "8cbbf9b2cc2758eb165cb022f7e52abcad2f669e710032c7c8f0cfdfa5c13890",
+      "sha256": "6e8947184a01d97ccebcb1560d7c454ee4ab9b90607940dd49f58d522019e67a",
+      "identical_to_workspace": false,
+      "bytes": 6851617,
+      "home_metadata_replaced": 1,
+      "texture_paths_replaced": 9,
+      "other_uncompressed_bytes_unchanged": true
+    },
+    "files": [
+      "PROMPT.md",
+      "README.md",
+      "build.py",
+      "character.blend",
+      "character.glb",
+      "generate_textures.py",
+      "input/ASSET-LICENSE.md",
+      "input/base.obj",
+      "input/environment.json",
+      "input/reference.png",
+      "input/upper-body.obj",
+      "renders/back.png",
+      "renders/beauty.png",
+      "renders/front.png",
+      "renders/side.png",
+      "renders/three-quarter.png",
+      "scene-report.json"
+    ]
+  },
+  "original_renders": {
+    "beauty.png": {
+      "width": 960,
+      "height": 1040,
+      "sha256": "3fb7f9436ec724d5b287a911a8b1590e18d651c59bf47caa252be55fc42dcabc",
+      "idat_sha256": "3b9066fc646740eae2cd9abf724119b53af39ec4af03163c3cf32dfc655c25b3",
+      "filtered_scanlines_sha256": "8b668b9c535ba6ca9bf35085be840211c11b22379aa23effa3cb0a12fe80f854",
+      "expected": [
+        960,
+        1040
+      ],
+      "dimensions_ok": true,
+      "original_sha256": "6aaabd732b8e8053fc80d53eedf43a4880c18658f3e30fd1432085b2f69b9d3e",
+      "removed_text_chunks": [
+        "File"
+      ],
+      "idat_unchanged": true
+    },
+    "front.png": {
+      "width": 768,
+      "height": 768,
+      "sha256": "6934a9eda987ccc396ee48eb8004ec3ba699b80846d73eb0e23912a7899cd596",
+      "idat_sha256": "4b1e6c200154f65886ecf0e8f680ea75260c787a99b4243120f3b844e897520f",
+      "filtered_scanlines_sha256": "6fdd0c01c1003400f31e2c2355e262fb750fcdc3f1c2b5d52a6cec2a70e41ae1",
+      "expected": [
+        768,
+        768
+      ],
+      "dimensions_ok": true,
+      "original_sha256": "6248cb4fd83f32667c449f449e4f13b1c3bbc47b7b8baa56cb87e40a9694d232",
+      "removed_text_chunks": [
+        "File"
+      ],
+      "idat_unchanged": true
+    },
+    "three-quarter.png": {
+      "width": 768,
+      "height": 768,
+      "sha256": "033c86a9f69c8368e8251fc3aeac47b596c030a136c1035a09c03a7fbd1c1591",
+      "idat_sha256": "2b6adf341b336ab55f16e45a1a83948726a8d7a4206595df61a344a18a050ad0",
+      "filtered_scanlines_sha256": "b1a4640e29775b5854dd2894f0d3974f0fac71b09a07fb77cce435757214aff8",
+      "expected": [
+        768,
+        768
+      ],
+      "dimensions_ok": true,
+      "original_sha256": "48d8aa9127a2f1439052cfcf7c084469fb7ef51520ba3300ad5467efc0f4f52b",
+      "removed_text_chunks": [
+        "File"
+      ],
+      "idat_unchanged": true
+    },
+    "side.png": {
+      "width": 768,
+      "height": 768,
+      "sha256": "f451c78ef953b83aa70b56cb6ec19d8e5bdc18ced96b1110163b36afcd06a5d5",
+      "idat_sha256": "dcd5b9195f5010ed611d1bb6eb42502fbf6db8141ee2727325b38514ae1407eb",
+      "filtered_scanlines_sha256": "b1d4570c95346841174cae757d70c695f62b83fbd8466dc8075d54d19dc68382",
+      "expected": [
+        768,
+        768
+      ],
+      "dimensions_ok": true,
+      "original_sha256": "348e8955b9c85b34a948cb8fce380a7671d4dd9367f5f3d95df7e1d7d0079872",
+      "removed_text_chunks": [
+        "File"
+      ],
+      "idat_unchanged": true
+    },
+    "back.png": {
+      "width": 768,
+      "height": 768,
+      "sha256": "eb9419615cca5b2146a8c5a390070a7dc08138eb6dbbb15002161909ac39adcf",
+      "idat_sha256": "548045ecb9917349d85c8fb3f9bd6ff5d4d519403b0c6a4d9135ab209e45469c",
+      "filtered_scanlines_sha256": "639b716f5ea661a796e6b07ededdb064c35c4c77f933e2b20dc38e279cf24f46",
+      "expected": [
+        768,
+        768
+      ],
+      "dimensions_ok": true,
+      "original_sha256": "5019894d3056bcb8217d0c6e62f86d035ca1fa87c593c2d116436566aa6bcd3d",
+      "removed_text_chunks": [
+        "File"
+      ],
+      "idat_unchanged": true
+    }
+  },
+  "independent_rebuild": {
+    "steps": [
+      {
+        "step": "build",
+        "exit_code": 0,
+        "seconds": 44.04
+      }
+    ],
+    "exit_code": 0,
+    "seconds": 44.06,
+    "produced_character_blend": true,
+    "produced_scene_report": true,
+    "renders": {
+      "beauty.png": {
+        "width": 960,
+        "height": 1040,
+        "sha256": "994b0752df0175220de6ff656787c9cb5c9cdc44aa461b0c6cfa10cdb989184e",
+        "idat_sha256": "a35151de809203dfbfdf1105de659886596fcbcc7d5977e021daec3e5183f8c9",
+        "filtered_scanlines_sha256": "0e6766cdea3fabd8b210209dda965ebfc3c1daf18e3795460d8a55a1971605d4",
+        "dimensions_ok": true,
+        "byte_identical_to_original": false,
+        "idat_identical_to_original": false,
+        "filtered_scanlines_identical": false
+      },
+      "front.png": {
+        "width": 768,
+        "height": 768,
+        "sha256": "841420c6421f35c2a726529319301c24c03fba472b23750d1536f0279f9499f1",
+        "idat_sha256": "887b09c447ad2c5aa601ed932328a2e13c320e6f47f3e42a50b5283d1a6cbc8d",
+        "filtered_scanlines_sha256": "d823debea39cecbcd3afa63cf89d24c9313f849b4c4c27ccb21e6488ba5aaba3",
+        "dimensions_ok": true,
+        "byte_identical_to_original": false,
+        "idat_identical_to_original": false,
+        "filtered_scanlines_identical": false
+      },
+      "three-quarter.png": {
+        "width": 768,
+        "height": 768,
+        "sha256": "0d8dda0b3a732552ddb3674bac13f846e7d771bfaec91071f495591ff5dd3a4f",
+        "idat_sha256": "018c0c1ff99104ec503393a8f087e3df7a151fe94c9fa60da0984eb92799dbc7",
+        "filtered_scanlines_sha256": "a4224402a2f4d300daaf83ba0b0c9ff2217a51c0b4fd2910a659aae72c851caa",
+        "dimensions_ok": true,
+        "byte_identical_to_original": false,
+        "idat_identical_to_original": false,
+        "filtered_scanlines_identical": false
+      },
+      "side.png": {
+        "width": 768,
+        "height": 768,
+        "sha256": "f5f5777f3cc34e35b2a558996f81f5aeef4422fa8eae66fa00317b79346752b8",
+        "idat_sha256": "cca70340fb94e70610f5f2a0befdfee1f0f87583f741caaf8f6144b7181947bb",
+        "filtered_scanlines_sha256": "c126c27aefb179f1496d0ac34adc9aec8ac1182993c1a17467c373c6f46a219a",
+        "dimensions_ok": true,
+        "byte_identical_to_original": false,
+        "idat_identical_to_original": false,
+        "filtered_scanlines_identical": false
+      },
+      "back.png": {
+        "width": 768,
+        "height": 768,
+        "sha256": "62c4f045e2477e39bed90a851b2403bb354470ab632ab819d6f66b0295cc4361",
+        "idat_sha256": "ea926b858622afaf6dc4ed3545eda154e8a7085cdb8b827a101db73dd8bb3f6d",
+        "filtered_scanlines_sha256": "789722e862e77ce0f3cba775b397fe1990d8bd8799d0a70f914e7e07a3c6b4ea",
+        "dimensions_ok": true,
+        "byte_identical_to_original": false,
+        "idat_identical_to_original": false,
+        "filtered_scanlines_identical": false
+      }
+    },
+    "all_five_expected_dimensions": true
+  },
+  "inspect_scene": {
+    "script": "scripts/inspect_scene.py",
+    "exit_code": 0,
+    "include": [
+      "Character"
+    ],
+    "original_reopened": true,
+    "original_sha256_after": "8cbbf9b2cc2758eb165cb022f7e52abcad2f669e710032c7c8f0cfdfa5c13890",
+    "published_sha256_after": "6e8947184a01d97ccebcb1560d7c454ee4ab9b90607940dd49f58d522019e67a",
+    "matching_properties": [
+      "scene",
+      "reopened_successfully",
+      "blender_version",
+      "render_engine",
+      "cycles_device",
+      "threads_mode",
+      "threads",
+      "samples",
+      "denoising",
+      "camera",
+      "cameras",
+      "objects",
+      "images",
+      "total_evaluated_mesh_vertices",
+      "native_hair_objects",
+      "limits",
+      "source_unchanged"
+    ]
+  },
+  "scene": {
+    "scene": "character.blend",
+    "source_sha256_before": "6e8947184a01d97ccebcb1560d7c454ee4ab9b90607940dd49f58d522019e67a",
+    "reopened_successfully": true,
+    "blender_version": "5.1.1",
+    "render_engine": "CYCLES",
+    "cycles_device": "CPU",
+    "threads_mode": "FIXED",
+    "threads": 3,
+    "samples": 32,
+    "denoising": true,
+    "camera": "Cam_Beauty",
+    "cameras": [
+      {
+        "name": "Cam_Beauty",
+        "type": "PERSP",
+        "ortho_scale": null
+      },
+      {
+        "name": "Cam_Front",
+        "type": "PERSP",
+        "ortho_scale": null
+      },
+      {
+        "name": "Cam_ThreeQuarter",
+        "type": "PERSP",
+        "ortho_scale": null
+      },
+      {
+        "name": "Cam_Side",
+        "type": "PERSP",
+        "ortho_scale": null
+      },
+      {
+        "name": "Cam_Back",
+        "type": "PERSP",
+        "ortho_scale": null
+      },
+      {
+        "name": "Cam_Closeup",
+        "type": "PERSP",
+        "ortho_scale": null
+      }
+    ],
+    "objects": [
+      {
+        "name": "Head_Body",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 4422,
+        "evaluated_vertices": 70386,
+        "evaluated_polygons": 70272,
+        "bounds": [
+          [
+            -0.13919119536876678,
+            -0.17525020241737366,
+            1.3467700481414795
+          ],
+          [
+            0.12540432810783386,
+            0.05186000093817711,
+            1.6551427841186523
+          ]
+        ]
+      },
+      {
+        "name": "Eye_L",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1490,
+        "evaluated_vertices": 1490,
+        "evaluated_polygons": 1536,
+        "bounds": [
+          [
+            0.04425838217139244,
+            -0.15298286080360413,
+            1.5055207014083862
+          ],
+          [
+            0.08209610730409622,
+            -0.1215171068906784,
+            1.5421277284622192
+          ]
+        ]
+      },
+      {
+        "name": "Cornea_L",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 830,
+        "evaluated_vertices": 830,
+        "evaluated_polygons": 864,
+        "bounds": [
+          [
+            0.04360219091176987,
+            -0.1542343944311142,
+            1.5049189329147339
+          ],
+          [
+            0.08270150423049927,
+            -0.12101366370916367,
+            1.5427134037017822
+          ]
+        ]
+      },
+      {
+        "name": "Caruncle_L",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 86,
+        "evaluated_vertices": 86,
+        "evaluated_polygons": 96,
+        "bounds": [
+          [
+            0.04502992704510689,
+            -0.15127211809158325,
+            1.5237971544265747
+          ],
+          [
+            0.050982516258955,
+            -0.1476593017578125,
+            1.5289682149887085
+          ]
+        ]
+      },
+      {
+        "name": "Eye_R",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1490,
+        "evaluated_vertices": 1490,
+        "evaluated_polygons": 1536,
+        "bounds": [
+          [
+            -0.014381004497408867,
+            -0.14939631521701813,
+            1.524044156074524
+          ],
+          [
+            0.023456720635294914,
+            -0.11793056130409241,
+            1.560651183128357
+          ]
+        ]
+      },
+      {
+        "name": "Cornea_R",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 830,
+        "evaluated_vertices": 830,
+        "evaluated_polygons": 864,
+        "bounds": [
+          [
+            -0.01503719761967659,
+            -0.1506478488445282,
+            1.5234423875808716
+          ],
+          [
+            0.02406211569905281,
+            -0.11742711812257767,
+            1.56123685836792
+          ]
+        ]
+      },
+      {
+        "name": "Caruncle_R",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 86,
+        "evaluated_vertices": 86,
+        "evaluated_polygons": 96,
+        "bounds": [
+          [
+            0.013996747322380543,
+            -0.14937403798103333,
+            1.5336002111434937
+          ],
+          [
+            0.019949335604906082,
+            -0.14576122164726257,
+            1.5387712717056274
+          ]
+        ]
+      },
+      {
+        "name": "Eyelashes",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1424,
+        "evaluated_vertices": 1424,
+        "evaluated_polygons": 1040,
+        "bounds": [
+          [
+            -0.006856865249574184,
+            -0.16124862432479858,
+            1.513398289680481
+          ],
+          [
+            0.07709790766239166,
+            -0.14382025599479675,
+            1.5565109252929688
+          ]
+        ]
+      },
+      {
+        "name": "Eyebrows",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1152,
+        "evaluated_vertices": 1152,
+        "evaluated_polygons": 768,
+        "bounds": [
+          [
+            -0.015236658044159412,
+            -0.1641196757555008,
+            1.5365737676620483
+          ],
+          [
+            0.09176427870988846,
+            -0.15323406457901,
+            1.571124792098999
+          ]
+        ]
+      },
+      {
+        "name": "Hair_Cap",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 841,
+        "evaluated_vertices": 3337,
+        "evaluated_polygons": 3264,
+        "bounds": [
+          [
+            -0.04429282993078232,
+            -0.1567455232143402,
+            1.4739896059036255
+          ],
+          [
+            0.13863401114940643,
+            0.04211565852165222,
+            1.6728287935256958
+          ]
+        ]
+      },
+      {
+        "name": "Hair_Main_Locks",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 5940,
+        "evaluated_vertices": 20736,
+        "evaluated_polygons": 17856,
+        "bounds": [
+          [
+            -0.23202326893806458,
+            -0.20585033297538757,
+            1.047494649887085
+          ],
+          [
+            0.138308584690094,
+            0.1721859872341156,
+            1.6658130884170532
+          ]
+        ]
+      },
+      {
+        "name": "Hair_Bangs_Wisps",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 2868,
+        "evaluated_vertices": 2868,
+        "evaluated_polygons": 1756,
+        "bounds": [
+          [
+            -0.14969345927238464,
+            -0.20722366869449615,
+            1.2927948236465454
+          ],
+          [
+            0.15705816447734833,
+            0.07551852613687515,
+            1.6620619297027588
+          ]
+        ]
+      },
+      {
+        "name": "Sweater_Torso",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1793,
+        "evaluated_vertices": 7169,
+        "evaluated_polygons": 7104,
+        "bounds": [
+          [
+            -0.2121359407901764,
+            -0.17886938154697418,
+            1.059999942779541
+          ],
+          [
+            0.214775949716568,
+            0.11220525950193405,
+            1.3860000371932983
+          ]
+        ]
+      },
+      {
+        "name": "Sweater_Collar",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1008,
+        "evaluated_vertices": 1008,
+        "evaluated_polygons": 1008,
+        "bounds": [
+          [
+            -0.09950000047683716,
+            -0.10449999570846558,
+            1.3268873691558838
+          ],
+          [
+            0.09950000047683716,
+            0.07450000196695328,
+            1.4031126499176025
+          ]
+        ]
+      },
+      {
+        "name": "Sweater_Sleeve_R",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1297,
+        "evaluated_vertices": 5185,
+        "evaluated_polygons": 5148,
+        "bounds": [
+          [
+            -0.28818458318710327,
+            -0.46700000762939453,
+            1.174368977546692
+          ],
+          [
+            -0.06301534175872803,
+            0.04629667475819588,
+            1.3954501152038574
+          ]
+        ]
+      },
+      {
+        "name": "Sweater_Sleeve_L",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Character"
+        ],
+        "base_vertices": 1297,
+        "evaluated_vertices": 5185,
+        "evaluated_polygons": 5148,
+        "bounds": [
+          [
+            0.062104202806949615,
+            -0.44699999690055847,
+            1.1511714458465576
+          ],
+          [
+            0.2785757780075073,
+            0.04632268473505974,
+            1.395047664642334
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Back_Wall",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 4,
+        "evaluated_vertices": 4,
+        "evaluated_polygons": 1,
+        "bounds": [
+          [
+            -3.0,
+            1.8499999046325684,
+            -1.350000023841858
+          ],
+          [
+            3.0,
+            1.8500001430511475,
+            4.650000095367432
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Window_Light",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 4,
+        "evaluated_vertices": 4,
+        "evaluated_polygons": 1,
+        "bounds": [
+          [
+            -2.0198822021484375,
+            0.8781044483184814,
+            0.7699999809265137
+          ],
+          [
+            -0.48011770844459534,
+            1.6218955516815186,
+            2.930000066757202
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Chair_Back",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 8,
+        "evaluated_vertices": 8,
+        "evaluated_polygons": 6,
+        "bounds": [
+          [
+            -0.32023608684539795,
+            0.23444925248622894,
+            1.2896497249603271
+          ],
+          [
+            -0.039763931185007095,
+            0.32555073499679565,
+            1.3703503608703613
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Table_Right",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 8,
+        "evaluated_vertices": 8,
+        "evaluated_polygons": 6,
+        "bounds": [
+          [
+            0.2566044330596924,
+            0.2968451678752899,
+            1.2489999532699585
+          ],
+          [
+            0.8433955907821655,
+            0.8031548857688904,
+            1.2710000276565552
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Counter_Shelf",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 8,
+        "evaluated_vertices": 8,
+        "evaluated_polygons": 6,
+        "bounds": [
+          [
+            0.5249999761581421,
+            1.5699999332427979,
+            1.7074999809265137
+          ],
+          [
+            1.375,
+            1.7300000190734863,
+            1.7325000762939453
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Plant_Pot",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 64,
+        "evaluated_vertices": 64,
+        "evaluated_polygons": 34,
+        "bounds": [
+          [
+            -0.7900000214576721,
+            0.9399999380111694,
+            1.25
+          ],
+          [
+            -0.5699999928474426,
+            1.159999966621399,
+            1.4700000286102295
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_00",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.8487396836280823,
+            1.0166903734207153,
+            1.6555414199829102
+          ],
+          [
+            -0.6622084975242615,
+            1.140750765800476,
+            1.7735917568206787
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_01",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.7253451943397522,
+            1.0080204010009766,
+            1.504271388053894
+          ],
+          [
+            -0.5084100365638733,
+            1.137406587600708,
+            1.695952296257019
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_02",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.8032611012458801,
+            1.066655158996582,
+            1.5050127506256104
+          ],
+          [
+            -0.6876732707023621,
+            1.2368221282958984,
+            1.6400063037872314
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_03",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6093571186065674,
+            1.084167718887329,
+            1.583720326423645
+          ],
+          [
+            -0.4031924903392792,
+            1.2295739650726318,
+            1.7332764863967896
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_04",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.8004878163337708,
+            1.0260329246520996,
+            1.467198371887207
+          ],
+          [
+            -0.6444661021232605,
+            1.1628129482269287,
+            1.6172206401824951
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_05",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.661108672618866,
+            1.1143220663070679,
+            1.54925537109375
+          ],
+          [
+            -0.5105128288269043,
+            1.3527618646621704,
+            1.7321522235870361
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_06",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6210170388221741,
+            1.028617262840271,
+            1.8111572265625
+          ],
+          [
+            -0.42427462339401245,
+            1.1936081647872925,
+            1.983896255493164
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_07",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6768977642059326,
+            0.9204656481742859,
+            1.7518333196640015
+          ],
+          [
+            -0.48150634765625,
+            1.0556899309158325,
+            1.924254298210144
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_08",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6975789666175842,
+            1.018700122833252,
+            1.51474130153656
+          ],
+          [
+            -0.47695261240005493,
+            1.1004810333251953,
+            1.7080801725387573
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_09",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6666038036346436,
+            0.8155613541603088,
+            1.8181257247924805
+          ],
+          [
+            -0.5496557950973511,
+            0.9528210759162903,
+            1.9582276344299316
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_10",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.9015972018241882,
+            0.8425197005271912,
+            1.711495041847229
+          ],
+          [
+            -0.7651638388633728,
+            0.9928346276283264,
+            1.8598076105117798
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_11",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.7990198731422424,
+            0.8619881272315979,
+            1.5748696327209473
+          ],
+          [
+            -0.648852527141571,
+            1.0869394540786743,
+            1.7513360977172852
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_12",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.7222836017608643,
+            0.8909099102020264,
+            1.5732508897781372
+          ],
+          [
+            -0.6239262819290161,
+            1.076062798500061,
+            1.71225106716156
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_13",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6833587288856506,
+            1.0585227012634277,
+            1.4752639532089233
+          ],
+          [
+            -0.5487111210823059,
+            1.2407572269439697,
+            1.6340316534042358
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_14",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.619169294834137,
+            0.9772602319717407,
+            1.6445913314819336
+          ],
+          [
+            -0.4228598475456238,
+            1.0728799104690552,
+            1.7879359722137451
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_15",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6920791864395142,
+            0.8249248266220093,
+            1.6629517078399658
+          ],
+          [
+            -0.5284558534622192,
+            1.0197023153305054,
+            1.7898931503295898
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_16",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.6671531200408936,
+            0.8554362654685974,
+            1.5170574188232422
+          ],
+          [
+            -0.5388619899749756,
+            0.9898520112037659,
+            1.6227774620056152
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Leaf_17",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 52,
+        "evaluated_vertices": 52,
+        "evaluated_polygons": 60,
+        "bounds": [
+          [
+            -0.7248210310935974,
+            0.857874870300293,
+            1.4598699808120728
+          ],
+          [
+            -0.6046139001846313,
+            1.0560061931610107,
+            1.640903115272522
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Flower_00",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 42,
+        "evaluated_vertices": 42,
+        "evaluated_polygons": 48,
+        "bounds": [
+          [
+            0.5830000042915344,
+            0.5579999685287476,
+            1.4180001020431519
+          ],
+          [
+            0.6270000338554382,
+            0.6019999980926514,
+            1.4620000123977661
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Flower_01",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 42,
+        "evaluated_vertices": 42,
+        "evaluated_polygons": 48,
+        "bounds": [
+          [
+            0.5604999661445618,
+            0.5883108973503113,
+            1.4480000734329224
+          ],
+          [
+            0.6044999957084656,
+            0.6323109269142151,
+            1.4919999837875366
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Flower_02",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 42,
+        "evaluated_vertices": 42,
+        "evaluated_polygons": 48,
+        "bounds": [
+          [
+            0.515500009059906,
+            0.5883108973503113,
+            1.4180001020431519
+          ],
+          [
+            0.5595000386238098,
+            0.6323109269142151,
+            1.4620000123977661
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Flower_03",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 42,
+        "evaluated_vertices": 42,
+        "evaluated_polygons": 48,
+        "bounds": [
+          [
+            0.49300000071525574,
+            0.5579999685287476,
+            1.4480000734329224
+          ],
+          [
+            0.5370000004768372,
+            0.6019999980926514,
+            1.4919999837875366
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Flower_04",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 42,
+        "evaluated_vertices": 42,
+        "evaluated_polygons": 48,
+        "bounds": [
+          [
+            0.515500009059906,
+            0.5276890993118286,
+            1.4180001020431519
+          ],
+          [
+            0.5595000386238098,
+            0.5716891288757324,
+            1.4620000123977661
+          ]
+        ]
+      },
+      {
+        "name": "Cafe_Flower_05",
+        "type": "MESH",
+        "hidden_render": false,
+        "collections": [
+          "Cafe_Env"
+        ],
+        "base_vertices": 42,
+        "evaluated_vertices": 42,
+        "evaluated_polygons": 48,
+        "bounds": [
+          [
+            0.5604999661445618,
+            0.5276890993118286,
+            1.4480000734329224
+          ],
+          [
+            0.6044999957084656,
+            0.5716891288757324,
+            1.4919999837875366
+          ]
+        ]
+      },
+      {
+        "name": "Light_Window_Key",
+        "type": "LIGHT",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Light_Front_Fill",
+        "type": "LIGHT",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Light_Hair_Rim",
+        "type": "LIGHT",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Light_Window_Rim",
+        "type": "LIGHT",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Cam_Beauty",
+        "type": "CAMERA",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Cam_Front",
+        "type": "CAMERA",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Cam_ThreeQuarter",
+        "type": "CAMERA",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Cam_Side",
+        "type": "CAMERA",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Cam_Back",
+        "type": "CAMERA",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      },
+      {
+        "name": "Cam_Closeup",
+        "type": "CAMERA",
+        "hidden_render": false,
+        "collections": [
+          "Lights_And_Cameras"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "face_albedo.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "face_bump.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "face_roughness.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "iris_brown.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "knit_albedo.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "knit_bump.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "knit_rib_albedo.png",
+        "size": [
+          512,
+          512
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "knit_rib_bump.png",
+        "size": [
+          512,
+          512
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      },
+      {
+        "name": "knit_roughness.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "packed": true,
+        "source": "FILE",
+        "file_exists": true
+      }
+    ],
+    "total_evaluated_mesh_vertices": 124546,
+    "native_hair_objects": [],
+    "limits": {
+      "all_images_at_most_2048": true,
+      "resources_resolve": true
+    },
+    "actual_evaluated_character_bounds": {
+      "min": [
+        -0.2873484790325165,
+        -0.46563392877578735,
+        1.0476248264312744
+      ],
+      "max": [
+        0.27829426527023315,
+        0.17205144464969635,
+        1.672741174697876
+      ],
+      "method": "World coordinates of evaluated mesh vertices, including converted curve geometry; native Curves objects contribute their authored control points."
+    },
+    "native_curves_not_exported": {
+      "objects": [],
+      "reason": "Native Curves (hair) objects have no faces; glTF mesh export cannot carry them. They remain in the .blend and in the Cycles renders."
+    },
+    "diagnostic_projection_bounds": [],
+    "glb_export": {
+      "path": "character.glb",
+      "selected_objects": [
+        "Sweater_Sleeve_L",
+        "Cornea_L",
+        "Caruncle_L",
+        "Eye_R",
+        "Head_Body",
+        "Eye_L",
+        "Cornea_R",
+        "Caruncle_R",
+        "Eyelashes",
+        "Eyebrows",
+        "Hair_Cap",
+        "Hair_Main_Locks",
+        "Sweater_Torso",
+        "Hair_Bangs_Wisps",
+        "Sweater_Sleeve_R",
+        "Sweater_Collar"
+      ],
+      "curves_converted_for_export_only": [],
+      "procedural_material_fallbacks": [
+        {
+          "source_material": "Mat_Sweater_Knit",
+          "base_color_linear": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "reason": "Unsupported procedural base-color graph; retained the material author's own swatch for GLB only."
+        },
+        {
+          "source_material": "Mat_Hair_Cap",
+          "base_color_linear": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "reason": "Unsupported procedural base-color graph; retained the material author's own swatch for GLB only."
+        },
+        {
+          "source_material": "Mat_Hair_Main",
+          "base_color_linear": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "reason": "Unsupported procedural base-color graph; retained the material author's own swatch for GLB only."
+        },
+        {
+          "source_material": "Mat_Hair_Wisps",
+          "base_color_linear": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "reason": "Unsupported procedural base-color graph; retained the material author's own swatch for GLB only."
+        },
+        {
+          "source_material": "Mat_Sweater_Rib",
+          "base_color_linear": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "reason": "Unsupported procedural base-color graph; retained the material author's own swatch for GLB only."
+        }
+      ],
+      "bytes": 11221136,
+      "sha256": "1237fb22c9e42f965cc165997386c27a2e49754fc34ffa0ca1e9e9522c9df736",
+      "note": "Procedural Blender shaders and lighting can differ in GLB. The source .blend was not saved or modified."
+    },
+    "source_sha256_after": "6e8947184a01d97ccebcb1560d7c454ee4ab9b90607940dd49f58d522019e67a",
+    "source_unchanged": true
+  },
+  "glb": {
+    "path": "character.glb",
+    "bytes": 11221136,
+    "sha256": "1237fb22c9e42f965cc165997386c27a2e49754fc34ffa0ca1e9e9522c9df736",
+    "container_magic_ok": true,
+    "container_version": 2,
+    "reimport": {
+      "meshes": 16,
+      "vertices": 141067,
+      "materials": 11,
+      "images": 7,
+      "lights": 0,
+      "cameras": 0
+    },
+    "reimport_succeeded": true
+  }
+}

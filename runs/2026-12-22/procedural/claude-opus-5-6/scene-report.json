@@ -1,0 +1,282 @@
+{
+ "blender_version": "5.1.1",
+ "render": {
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 32,
+  "denoising": true,
+  "threads": 3,
+  "view_transform": "Standard"
+ },
+ "reopened_ok": true,
+ "reference_photo_in_blend": false,
+ "character_bounds_m": {
+  "min": [
+   -0.2703,
+   -0.7037,
+   0.9347
+  ],
+  "max": [
+   0.2489,
+   0.1207,
+   1.6625
+  ]
+ },
+ "counts": {
+  "character_base": 884179,
+  "character_evaluated": 894507,
+  "environment_evaluated": 9008,
+  "total_evaluated": 903515,
+  "note": "メッシュは頂点数、カーブは制御点数。レンダー時のカーブ細分は含まない"
+ },
+ "important_objects": {
+  "CHR_Sweater": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 146201,
+   "evaluated_vertices_or_points": 146201,
+   "strands": null,
+   "materials": [
+    "MAT_Knit_DustyPink"
+   ]
+  },
+  "CHR_Collar_Rib": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 15808,
+   "evaluated_vertices_or_points": 15808,
+   "strands": null,
+   "materials": [
+    "MAT_Knit_DustyPink"
+   ]
+  },
+  "CHR_Hem_Rib": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 36000,
+   "evaluated_vertices_or_points": 36000,
+   "strands": null,
+   "materials": [
+    "MAT_Knit_DustyPink"
+   ]
+  },
+  "CHR_Cuff_Rib_R": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 9152,
+   "evaluated_vertices_or_points": 9152,
+   "strands": null,
+   "materials": [
+    "MAT_Knit_DustyPink"
+   ]
+  },
+  "CHR_Cuff_Rib_L": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 9152,
+   "evaluated_vertices_or_points": 9152,
+   "strands": null,
+   "materials": [
+    "MAT_Knit_DustyPink"
+   ]
+  },
+  "CHR_Hand_R": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 1729,
+   "evaluated_vertices_or_points": 6893,
+   "strands": null,
+   "materials": [
+    "MAT_Skin"
+   ]
+  },
+  "CHR_Hand_L": {
+   "type": "MESH",
+   "collection": "CHARACTER_Clothing",
+   "base_vertices_or_points": 1729,
+   "evaluated_vertices_or_points": 6893,
+   "strands": null,
+   "materials": [
+    "MAT_Skin"
+   ]
+  },
+  "CHR_Hair_Main": {
+   "type": "CURVES",
+   "collection": "CHARACTER_Hair",
+   "base_vertices_or_points": 500000,
+   "evaluated_vertices_or_points": 500000,
+   "strands": 25000,
+   "materials": [
+    "MAT_Hair_Chestnut"
+   ]
+  },
+  "CHR_Hair_Bangs": {
+   "type": "CURVES",
+   "collection": "CHARACTER_Hair",
+   "base_vertices_or_points": 17640,
+   "evaluated_vertices_or_points": 17640,
+   "strands": 980,
+   "materials": [
+    "MAT_Hair_Chestnut"
+   ]
+  },
+  "CHR_Eyelashes": {
+   "type": "CURVES",
+   "collection": "CHARACTER_Hair",
+   "base_vertices_or_points": 3500,
+   "evaluated_vertices_or_points": 3500,
+   "strands": 500,
+   "materials": [
+    "MAT_Lash"
+   ]
+  },
+  "CHR_Eyebrows": {
+   "type": "CURVES",
+   "collection": "CHARACTER_Hair",
+   "base_vertices_or_points": 5200,
+   "evaluated_vertices_or_points": 5200,
+   "strands": 1040,
+   "materials": [
+    "MAT_Brow"
+   ]
+  },
+  "CHR_Sweater_Fuzz": {
+   "type": "CURVES",
+   "collection": "CHARACTER_Hair",
+   "base_vertices_or_points": 72000,
+   "evaluated_vertices_or_points": 72000,
+   "strands": 18000,
+   "materials": [
+    "MAT_Fuzz"
+   ]
+  },
+  "CHR_Head_Skin": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 59480,
+   "evaluated_vertices_or_points": 59480,
+   "strands": null,
+   "materials": [
+    "MAT_Skin"
+   ]
+  },
+  "CHR_Eyeball_L": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 1792,
+   "evaluated_vertices_or_points": 1792,
+   "strands": null,
+   "materials": [
+    "MAT_Eyeball_Iris"
+   ]
+  },
+  "CHR_Cornea_L": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 1280,
+   "evaluated_vertices_or_points": 1280,
+   "strands": null,
+   "materials": [
+    "MAT_Cornea"
+   ]
+  },
+  "CHR_Caruncle_L": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 222,
+   "evaluated_vertices_or_points": 222,
+   "strands": null,
+   "materials": [
+    "MAT_Caruncle"
+   ]
+  },
+  "CHR_Eyeball_R": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 1792,
+   "evaluated_vertices_or_points": 1792,
+   "strands": null,
+   "materials": [
+    "MAT_Eyeball_Iris"
+   ]
+  },
+  "CHR_Cornea_R": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 1280,
+   "evaluated_vertices_or_points": 1280,
+   "strands": null,
+   "materials": [
+    "MAT_Cornea"
+   ]
+  },
+  "CHR_Caruncle_R": {
+   "type": "MESH",
+   "collection": "CHARACTER_Head",
+   "base_vertices_or_points": 222,
+   "evaluated_vertices_or_points": 222,
+   "strands": null,
+   "materials": [
+    "MAT_Caruncle"
+   ]
+  }
+ },
+ "cameras": [
+  "CAM_Beauty",
+  "CAM_front",
+  "CAM_three-quarter",
+  "CAM_side",
+  "CAM_back"
+ ],
+ "generated_textures": [
+  {
+   "name": "TEX_knit_height",
+   "size": [
+    768,
+    768
+   ],
+   "packed": true,
+   "description": "数式で生成したメリヤス編み 4x4 目の高さマップ (色とバンプに使用)"
+  },
+  {
+   "name": "手続きノード",
+   "size": null,
+   "packed": null,
+   "description": "肌ムラ/毛穴 Noise+Voronoi、虹彩の放射繊維、毛糸の毛羽ノイズ、頂点属性マスク (唇・頬・目元・生え際)"
+  }
+ ],
+ "renders": [
+  {
+   "file": "renders/beauty.png",
+   "exists": true
+  },
+  {
+   "file": "renders/front.png",
+   "exists": true
+  },
+  {
+   "file": "renders/three-quarter.png",
+   "exists": true
+  },
+  {
+   "file": "renders/side.png",
+   "exists": true
+  },
+  {
+   "file": "renders/back.png",
+   "exists": true
+  }
+ ],
+ "render_time_seconds": null,
+ "likeness_metric": null,
+ "limitations": [
+  "写真1枚からの目視・ランドマーク近似であり、同一の顔の復元ではない",
+  "側面・背面・手・裾・隠れた耳は推定",
+  "編み目はバンプで、糸1本ごとのジオメトリではない (リブの畝は実形状)",
+  "しわは手続き変形で、布シミュレーションではない",
+  "髪は約2.5万本で実際より太く少ない。束感と毛流れは写真と一致しない",
+  "写真で左耳が見える量や前髪の配置は完全には一致しない",
+  "肌の微細ディテールは控えめで、CG的な滑らかさが残る",
+  "カフェは簡略化した小物。リグ・口腔内・脚は未制作"
+ ]
+}

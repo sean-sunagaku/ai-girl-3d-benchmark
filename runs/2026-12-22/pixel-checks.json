@@ -1,0 +1,80 @@
+{
+  "method": "Decoded 8-bit channels, unchanged PNG dimensions and channel order. A pixel differs if any channel differs.",
+  "views": {
+    "beauty": {
+      "shape": [
+        1040,
+        960,
+        4
+      ],
+      "submitted_equals_collected": true,
+      "pixels": 998400,
+      "different_pixels": 0,
+      "max_channel_delta": 0,
+      "mean_absolute_channel_delta": 0.0,
+      "pixel_identical": true,
+      "collected_pixels_sha256": "4b1e2846c8d54b3eec568c29ea16dbcedafc9ce2c9ca1c7e222ab3535126e7fc",
+      "rebuilt_pixels_sha256": "4b1e2846c8d54b3eec568c29ea16dbcedafc9ce2c9ca1c7e222ab3535126e7fc"
+    },
+    "front": {
+      "shape": [
+        768,
+        768,
+        4
+      ],
+      "submitted_equals_collected": true,
+      "pixels": 589824,
+      "different_pixels": 0,
+      "max_channel_delta": 0,
+      "mean_absolute_channel_delta": 0.0,
+      "pixel_identical": true,
+      "collected_pixels_sha256": "e5d2e2a2d364af66908c0c3388d2f7cc845992d0c68dc561162c9eada1bfe8a8",
+      "rebuilt_pixels_sha256": "e5d2e2a2d364af66908c0c3388d2f7cc845992d0c68dc561162c9eada1bfe8a8"
+    },
+    "three-quarter": {
+      "shape": [
+        768,
+        768,
+        4
+      ],
+      "submitted_equals_collected": true,
+      "pixels": 589824,
+      "different_pixels": 0,
+      "max_channel_delta": 0,
+      "mean_absolute_channel_delta": 0.0,
+      "pixel_identical": true,
+      "collected_pixels_sha256": "c6c0c8f49f82e97cc2d8d35a36ad305a5c9f1f6e30b1033209278749ffa9c253",
+      "rebuilt_pixels_sha256": "c6c0c8f49f82e97cc2d8d35a36ad305a5c9f1f6e30b1033209278749ffa9c253"
+    },
+    "side": {
+      "shape": [
+        768,
+        768,
+        4
+      ],
+      "submitted_equals_collected": true,
+      "pixels": 589824,
+      "different_pixels": 0,
+      "max_channel_delta": 0,
+      "mean_absolute_channel_delta": 0.0,
+      "pixel_identical": true,
+      "collected_pixels_sha256": "a214634757d6a4e1b0445fbfdffe14c9780a2fdec73e311f9edeb64b9e3d73d1",
+      "rebuilt_pixels_sha256": "a214634757d6a4e1b0445fbfdffe14c9780a2fdec73e311f9edeb64b9e3d73d1"
+    },
+    "back": {
+      "shape": [
+        768,
+        768,
+        4
+      ],
+      "submitted_equals_collected": true,
+      "pixels": 589824,
+      "different_pixels": 0,
+      "max_channel_delta": 0,
+      "mean_absolute_channel_delta": 0.0,
+      "pixel_identical": true,
+      "collected_pixels_sha256": "825aa17c525c9bf4c1366b436bd0b01bc1b19524d4934e1440f417748d7c2876",
+      "rebuilt_pixels_sha256": "825aa17c525c9bf4c1366b436bd0b01bc1b19524d4934e1440f417748d7c2876"
+    }
+  }
+}

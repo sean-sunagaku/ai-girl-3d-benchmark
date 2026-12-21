@@ -1,0 +1,121 @@
+{
+  "blenderVersion": "5.1.1",
+  "renderEngine": "CYCLES",
+  "renderDevice": "CPU",
+  "samples": 32,
+  "denoiser": "OPENIMAGEDENOISE",
+  "colorManagement": {
+    "viewTransform": "AgX",
+    "look": "AgX - Base Contrast",
+    "exposure": -0.35
+  },
+  "characterObjects": [
+    "Caruncle_L",
+    "Caruncle_R",
+    "Cornea_L",
+    "Cornea_R",
+    "Eye_L",
+    "Eye_R",
+    "Eyebrows",
+    "Eyelashes",
+    "Hair_Bangs_Wisps",
+    "Hair_Cap",
+    "Hair_Main_Locks",
+    "Head_Body",
+    "Sweater_Collar",
+    "Sweater_Sleeve_L",
+    "Sweater_Sleeve_R",
+    "Sweater_Torso"
+  ],
+  "characterBoundsMeters": {
+    "min": [
+      -0.2882,
+      -0.467,
+      1.0475
+    ],
+    "max": [
+      0.2786,
+      0.1722,
+      1.6728
+    ]
+  },
+  "baseMeshVertices": 26854,
+  "evaluatedMeshVertices": 123262,
+  "generatedTextures": [
+    {
+      "name": "face_albedo.png",
+      "description": "face_albedo"
+    },
+    {
+      "name": "face_bump.png",
+      "description": "face_bump"
+    },
+    {
+      "name": "face_roughness.png",
+      "description": "face_roughness"
+    },
+    {
+      "name": "iris_brown.png",
+      "description": "iris_brown"
+    },
+    {
+      "name": "knit_albedo.png",
+      "description": "knit_albedo"
+    },
+    {
+      "name": "knit_bump.png",
+      "description": "knit_bump"
+    },
+    {
+      "name": "knit_rib_albedo.png",
+      "description": "knit_rib_albedo"
+    },
+    {
+      "name": "knit_rib_bump.png",
+      "description": "knit_rib_bump"
+    },
+    {
+      "name": "knit_roughness.png",
+      "description": "knit_roughness"
+    }
+  ],
+  "renders": [
+    {
+      "file": "renders/beauty.png",
+      "width": 960,
+      "height": 1040,
+      "background": "cafe suggestion"
+    },
+    {
+      "file": "renders/front.png",
+      "width": 768,
+      "height": 768,
+      "background": "plain warm neutral"
+    },
+    {
+      "file": "renders/three-quarter.png",
+      "width": 768,
+      "height": 768,
+      "background": "plain warm neutral"
+    },
+    {
+      "file": "renders/side.png",
+      "width": 768,
+      "height": 768,
+      "background": "plain warm neutral"
+    },
+    {
+      "file": "renders/back.png",
+      "width": 768,
+      "height": 768,
+      "background": "plain warm neutral"
+    }
+  ],
+  "limitations": [
+    "Hair is constructed from multi-layered curved tapered ribbon meshes rather than Blender Hair Curves particle simulation.",
+    "Sweater sleeves terminate in rounded closed knit cuffs near the foreground edges rather than sculpted bare hands/fingers (hands are out of frame in the reference photo).",
+    "Facial likeness, side/back skull contour, back hair drapes, and rear sweater geometry are procedural approximations/inferences from a single frontal reference photo.",
+    "Cafe background is a simple soft-focus geometric suggestion for depth and lighting rather than a detailed architectural interior.",
+    "Diagnostic views hide the Cafe_Env collection and use a plain world background while keeping identical character geometry and materials."
+  ]
+}

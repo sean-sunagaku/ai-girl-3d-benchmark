@@ -1,6 +1,85 @@
 {
-  "default_model": "gpt-6.2-astra",
+  "default_model": "claude-opus-5-6",
   "models": {
+    "claude-opus-5-6": {
+      "model": "Claude Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "run_date": "2026.12.22",
+      "harness": "Claude Code 2.1.354 · Claude Max",
+      "stages": {
+        "procedural": {
+          "glb": "../runs/2026-12-22/procedural/claude-opus-5-6/character.glb",
+          "blend": "../runs/2026-12-22/procedural/claude-opus-5-6/character.blend",
+          "code": "../runs/2026-12-22/procedural/claude-opus-5-6/build.py",
+          "readme": "../runs/2026-12-22/procedural/claude-opus-5-6/README.md",
+          "validation": "../runs/2026-12-22/procedural/claude-opus-5-6/validation.json",
+          "renders": {
+            "beauty": "../runs/2026-12-22/procedural/claude-opus-5-6/renders/beauty.png",
+            "front": "../runs/2026-12-22/procedural/claude-opus-5-6/renders/front.png",
+            "three-quarter": "../runs/2026-12-22/procedural/claude-opus-5-6/renders/three-quarter.png",
+            "side": "../runs/2026-12-22/procedural/claude-opus-5-6/renders/side.png",
+            "back": "../runs/2026-12-22/procedural/claude-opus-5-6/renders/back.png"
+          },
+          "camera_orbit": "0deg 80deg 95%",
+          "glb_note": "GLBには髪・前髪・眉・まつ毛・ニットの毛羽が含まれません。肌・虹彩・ニットの色も簡略化されます。元の状態は下の5枚の画像とBlenderシーンで確認できます。"
+        }
+      },
+      "run_record": "../runs/2026-12-22/run.json",
+      "pending_note": "写真テクスチャ許可版は今回の対象外です。",
+      "cost_note": "Claude Max のサブスクリプション枠で制作。入力 66、出力 102,759 トークン。キャッシュ書き込み 181,093、読み取り 3,751,764 トークンは別計上です。Claude Code の費用換算値は 4.25454 米ドルで、追加使用量は無効です。"
+    },
+    "gemini-helium": {
+      "model": "Gemini Helium",
+      "model_id": "gemini-helium-medium",
+      "run_date": "2026.12.19",
+      "harness": "agy 1.6.1 · Google AI Ultra（Medium）",
+      "stages": {
+        "procedural": {
+          "glb": "../runs/2026-12-19/procedural/gemini-helium/character.glb",
+          "blend": "../runs/2026-12-19/procedural/gemini-helium/character.blend",
+          "code": "../runs/2026-12-19/procedural/gemini-helium/build.py",
+          "readme": "../runs/2026-12-19/procedural/gemini-helium/README.md",
+          "validation": "../runs/2026-12-19/procedural/gemini-helium/validation.json",
+          "renders": {
+            "beauty": "../runs/2026-12-19/procedural/gemini-helium/renders/beauty.png",
+            "front": "../runs/2026-12-19/procedural/gemini-helium/renders/front.png",
+            "three-quarter": "../runs/2026-12-19/procedural/gemini-helium/renders/three-quarter.png",
+            "side": "../runs/2026-12-19/procedural/gemini-helium/renders/side.png",
+            "back": "../runs/2026-12-19/procedural/gemini-helium/renders/back.png"
+          },
+          "camera_orbit": "0deg 80deg 95%"
+        }
+      },
+      "run_record": "../runs/2026-12-19/run.json",
+      "pending_note": "写真テクスチャ許可版は今回の対象外です。",
+      "cost_note": "Google AI Ultra のサブスクリプション枠で制作。agy の最終記録では入力 186,059、出力 73,327、合計 259,386 トークン。キャッシュ読み取り 3,576,196 トークンは別計上です。従量課金 API は利用していません。"
+    },
+    "gpt-6.3-astra": {
+      "model": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "run_date": "2026.12.12",
+      "harness": "Codex CLI 0.177.3（対話版・Fast）",
+      "stages": {
+        "procedural": {
+          "glb": "../runs/2026-12-12/procedural/gpt-6.3-astra/character.glb",
+          "blend": "../runs/2026-12-12/procedural/gpt-6.3-astra/character.blend",
+          "code": "../runs/2026-12-12/procedural/gpt-6.3-astra/build.py",
+          "readme": "../runs/2026-12-12/procedural/gpt-6.3-astra/README.md",
+          "validation": "../runs/2026-12-12/procedural/gpt-6.3-astra/validation.json",
+          "renders": {
+            "beauty": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/beauty.png",
+            "front": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/front.png",
+            "three-quarter": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/three-quarter.png",
+            "side": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/side.png",
+            "back": "../runs/2026-12-12/procedural/gpt-6.3-astra/renders/back.png"
+          },
+          "camera_orbit": "0deg 80deg 95%"
+        }
+      },
+      "run_record": "../runs/2026-12-12/run.json",
+      "pending_note": "写真テクスチャ許可版は今回の対象外です。",
+      "cost_note": "Codex のサブスクリプション枠で制作。入力 2,613,176（うちキャッシュ 2,558,848）、出力 17,304 トークン。従量課金 API の利用はありません。"
+    },
     "gpt-6.2-astra": {
       "model": "GPT-6.2 Astra",
       "model_id": "gpt-6.2-astra",

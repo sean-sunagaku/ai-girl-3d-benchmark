@@ -1,0 +1,69 @@
+{
+  "blender": "5.1.1",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 32,
+  "threads": 3,
+  "denoising": true,
+  "character_bounds_m": {
+    "min": [
+      -0.24665798246860504,
+      -0.4270000159740448,
+      1.062000036239624
+    ],
+    "max": [
+      0.2406374216079712,
+      0.1686129868030548,
+      1.6606254577636719
+    ],
+    "method": "Evaluated mesh vertices and strand centers"
+  },
+  "character_mesh_vertices": 248198,
+  "character_evaluated_mesh_vertices": 286170,
+  "character_evaluated_polygons": 282938,
+  "scene_evaluated_mesh_vertices": 304858,
+  "hair_points": 390689,
+  "hair_strands": 12829,
+  "important_objects": [
+    "Lumi • continuous facial sculpt",
+    "Globe • shaded limbus",
+    "Corneal dome • amber",
+    "Feather brows",
+    "Globe • shaded limbus.001",
+    "Corneal dome • amber.001",
+    "Feather brows.001",
+    "Neck",
+    "Pullover • draped yoke",
+    "Folded crew rib",
+    "Sleeve • reach",
+    "Sleeve • reach.001",
+    "Parting • foundation",
+    "Parting • foundation.001",
+    "Filaments 00",
+    "Filaments 01",
+    "Filaments 02",
+    "Filaments 03",
+    "Filaments 04",
+    "Selfie"
+  ],
+  "generated_textures": [
+    "Point colors for skin and iris detail, point roughness for lips",
+    "Object noise bump for skin",
+    "UV procedural stitch with noise, dye ramp and bump for wool",
+    "No image maps"
+  ],
+  "renders": [
+    "renders/beauty.png",
+    "renders/front.png",
+    "renders/three-quarter.png",
+    "renders/side.png",
+    "renders/back.png"
+  ],
+  "limitations": [
+    "Single view interpretation. Depth, anatomy, back and garment cut inferred.",
+    "Stylized smooth skin and lids, simplified ears and shaded corneal domes.",
+    "Overlapping locks and pullover sections, possible strand intersections.",
+    "Cropped bust, closed sleeve ends without hands, no lower body, no rig.",
+    "Simplified cafe props."
+  ]
+}

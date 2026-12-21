@@ -1,0 +1,85 @@
+{
+  "date_jst": "2026-12-19",
+  "source_commit": "4f8eff6ddf8736db0fba74c11042ae689ea5faa8",
+  "appearance_evaluation": false,
+  "harness": {
+    "name": "Antigravity CLI",
+    "version": "1.6.1",
+    "reasoning_effort": "medium",
+    "auth": "Google AI Ultra OAuth",
+    "useG1Credits": false,
+    "mode": "print, isolated case, embedded server",
+    "workspace": ".work/gemini-helium-procedural-2026-12-19",
+    "workspace_prepared_with": "scripts/prepare_case.py",
+    "first_tool_decoded_reference": true,
+    "inputs": [
+      "input/ASSET-LICENSE.md",
+      "input/base.obj",
+      "input/environment.json",
+      "input/reference.png",
+      "input/upper-body.obj"
+    ],
+    "prompt_sha256": "8dab300d7beafc5425b63b63ad067ec4cecb827cc5f5cc9b5000a9208bfb1105",
+    "prompt_bytes": 6095,
+    "prompt_user_message_matches_canonical_bytes": true,
+    "executable_path_changes": [],
+    "continuation_instructions_sent": 1
+  },
+  "stages": {
+    "procedural": {
+      "status": "complete",
+      "models": [
+        "gemini-helium"
+      ]
+    },
+    "photo-textured": {
+      "status": "not_run"
+    }
+  },
+  "models": {
+    "gemini-helium": {
+      "model_id": "gemini-helium-medium",
+      "requested_model": "Gemini Helium",
+      "path": "procedural/gemini-helium",
+      "timeline_jst": [
+        {
+          "start": "2026-12-19T12:56:29+09:00",
+          "end": "2026-12-19T12:57:02+09:00",
+          "duration": 29.425687,
+          "wall": 32.72,
+          "usage": {
+            "input_tokens": 35218,
+            "output_tokens": 2095,
+            "thinking_tokens": 927,
+            "cache_read_tokens": 93596,
+            "total_tokens": 37313
+          }
+        },
+        {
+          "start": "2026-12-19T12:57:45+09:00",
+          "end": "2026-12-19T13:05:41+09:00",
+          "duration": 548.614206,
+          "wall": 475.98,
+          "usage": {
+            "input_tokens": 186059,
+            "output_tokens": 73327,
+            "thinking_tokens": 12351,
+            "cache_read_tokens": 3576196,
+            "total_tokens": 259386
+          }
+        }
+      ],
+      "cli_results_are_cumulative": true,
+      "cli_seconds": 548.614,
+      "elapsed_seconds": 552.0,
+      "usage": {
+        "input_tokens": 186059,
+        "output_tokens": 73327,
+        "thinking_tokens": 12351,
+        "cache_read_tokens": 3576196,
+        "total_tokens": 259386
+      },
+      "validation": "procedural/gemini-helium/validation.json"
+    }
+  }
+}
