@@ -221,6 +221,16 @@
       "run_record": "runs/2026-12-19/run.json",
       "technical_validation": "runs/2026-12-19/procedural/gemini-helium/validation.json",
       "existing_web_glb": true
+    },
+    {
+      "id": "claude-opus-5-6",
+      "date_jst": "2026-12-22",
+      "stage": "procedural",
+      "requested_model": "claude-opus-5-6",
+      "path": "runs/2026-12-22/procedural/claude-opus-5-6",
+      "run_record": "runs/2026-12-22/run.json",
+      "technical_validation": "runs/2026-12-22/procedural/claude-opus-5-6/validation.json",
+      "existing_web_glb": true
     }
   ]
 }

@@ -1,0 +1,133 @@
+{
+  "date_jst": "2026-12-22",
+  "source_commit": "87ed0fbb0571e8b4fbabdc622c8d2bd7932b4e83",
+  "appearance_evaluation": false,
+  "harness": {
+    "name": "Claude Code",
+    "version": "2.1.354",
+    "auth": "Claude Max (claude.ai OAuth)",
+    "api_provider": "firstParty",
+    "api_key_used": false,
+    "extra_usage_enabled": false,
+    "mode": "print, isolated case, JSON output, stdin closed",
+    "workspace": ".work/claude-opus-5-6-procedural-2026-12-22",
+    "workspace_prepared_with": "scripts/prepare_case.py",
+    "first_tool_decoded_reference": true,
+    "inputs": [
+      "input/ASSET-LICENSE.md",
+      "input/base.obj",
+      "input/environment.json",
+      "input/reference.png",
+      "input/upper-body.obj"
+    ],
+    "prompt_sha256": "8dab300d7beafc5425b63b63ad067ec4cecb827cc5f5cc9b5000a9208bfb1105",
+    "prompt_bytes": 6095,
+    "prompt_user_message_matches_canonical_bytes": true,
+    "executable_path_changes": [],
+    "continuation_instructions_sent": 0,
+    "record": "harness/README.md",
+    "auth_checks": {
+      "max_login_before_and_after": true,
+      "extra_usage_disabled_before_and_after": true,
+      "anthropic_login_route_records": 32,
+      "other_route_records": 0
+    }
+  },
+  "stages": {
+    "procedural": {
+      "status": "complete",
+      "models": [
+        "claude-opus-5-6"
+      ]
+    },
+    "photo-textured": {
+      "status": "not_run"
+    }
+  },
+  "models": {
+    "claude-opus-5-6": {
+      "model_id": "claude-opus-5-6",
+      "requested_model": "Claude Opus 5.6",
+      "path": "procedural/claude-opus-5-6",
+      "timeline_jst": [
+        {
+          "start": "2026-12-22T07:34:28.232+09:00",
+          "end": "2026-12-22T07:58:33.491+09:00",
+          "duration": 1444.919,
+          "wall": 1445.253,
+          "usage": {
+            "input_tokens": 66,
+            "cache_creation_input_tokens": 181093,
+            "cache_read_input_tokens": 3751764,
+            "output_tokens": 102759,
+            "output_tokens_details": {
+              "thinking_tokens": 34208
+            },
+            "server_tool_use": {
+              "web_search_requests": 0,
+              "web_fetch_requests": 0
+            },
+            "service_tier": "standard",
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 181093,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "inference_geo": "global",
+            "iterations": [],
+            "speed": "standard",
+            "fallback_credit": null
+          },
+          "total_cost_usd": 4.254540799999998
+        }
+      ],
+      "cli_results_are_cumulative": true,
+      "cli_seconds": 1444.919,
+      "elapsed_seconds": 1445.253,
+      "duration_api_ms": 847353,
+      "num_turns": 65,
+      "usage": {
+        "input_tokens": 66,
+        "cache_creation_input_tokens": 181093,
+        "cache_read_input_tokens": 3751764,
+        "output_tokens": 102759,
+        "output_tokens_details": {
+          "thinking_tokens": 34208
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 181093,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "total_cost_usd": 4.254540799999998,
+      "model_usage": {
+        "claude-opus-5-6": {
+          "inputTokens": 66,
+          "outputTokens": 102759,
+          "cacheReadInputTokens": 3751764,
+          "cacheCreationInputTokens": 181093,
+          "webSearchRequests": 0,
+          "costUSD": 4.254540799999998,
+          "contextWindow": 1000000,
+          "maxOutputTokens": 128000,
+          "thinkingTokens": 34208,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationEphemeral1hInputTokens": 181093,
+          "canonicalModel": "claude-opus-5-6",
+          "provider": "firstParty",
+          "costBasis": "list"
+        }
+      },
+      "billing": "Claude Max subscription. total_cost_usd uses the CLI list price. No billing statement was checked.",
+      "validation": "procedural/claude-opus-5-6/validation.json"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # AI Girl 3D Benchmark
 
-参照写真1枚から、2026-10-14の4モデルと、後日追加したKimi K3.1 Pro・GPT-6.1 Terra・Claude Fable 5.2・Gemini 4 Carbon・GPT-6.2 Astra・GPT-6.2 Sol・Gemini 4 Hydrogen・Gemini 4 Neon・GPT-6.3 Astra・Gemini Heliumが実際のBlenderで制作した人物の上半身モデルを公開します。元の写真、渡した指示、生成コード、レンダー画像、編集可能なBlenderシーンを、誰でも見て使える形で収録しています。
+参照写真1枚から、2026-10-14の4モデルと、後日追加したKimi K3.1 Pro・GPT-6.1 Terra・Claude Fable 5.2・Gemini 4 Carbon・GPT-6.2 Astra・GPT-6.2 Sol・Gemini 4 Hydrogen・Gemini 4 Neon・GPT-6.3 Astra・Gemini Helium・Claude Opus 5.6が実際のBlenderで制作した人物の上半身モデルを公開します。元の写真、渡した指示、生成コード、レンダー画像、編集可能なBlenderシーンを、誰でも見て使える形で収録しています。
 
 **外見の採点・順位付けは行いません。元写真と成果物を見比べてください。**
 
@@ -10,6 +10,12 @@
 - [同じ入力で制作する・既存のモデルを開く](docs/REPRODUCE.md)
 - [実験条件と収録範囲](docs/PROTOCOL.md)
 - [AI向けの制作・閲覧手順スキル](skills/blender-character-benchmark/SKILL.md)
+
+## Claude Opus 5.6 の追加実行（2026-12-22）
+
+[5方向の画像と技術検査](runs/2026-12-22/README.md) · [編集用シーン](runs/2026-12-22/procedural/claude-opus-5-6/character.blend) · [人物のGLB](runs/2026-12-22/procedural/claude-opus-5-6/character.glb) · [実行記録](runs/2026-12-22/run.json)
+
+Claude Code 2.1.354 で初回版を制作し、別の作業場所で再ビルドと5方向のレンダーを確認しました。髪・前髪・眉・まつ毛・ニットの毛羽は Blender の Curves で、GLB には含まれません。これらは PNG と編集用シーンで確認できます。
 
 ## Gemini Helium の追加実行（2026-12-19）
 

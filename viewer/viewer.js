@@ -34,6 +34,7 @@ function selectStage(next) {
   document.querySelectorAll('[data-stage]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.stage === stage)));
   $('#stage-number').textContent = stage === 'procedural' ? '01' : '02';
   $('#stage-description').textContent = stage === 'procedural' ? '写真テクスチャを使わず、形の参照から制作。' : '同じモデルの初回成果物を引き継ぎ、写真由来のテクスチャも許可した仕上げ。';
+  if (entry.glb_note) $('#stage-description').textContent += ' ' + entry.glb_note;
   // Re-selecting the current GLB does not trigger a new load event.
   modelLoaded = model.src === entry.glb && model.loaded === true;
   loading.textContent = '3Dモデルを読み込んでいます…';
